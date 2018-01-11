@@ -2,15 +2,17 @@
 
 DataLake is a repository of datasets used for training content development of DataSeer.
 
-## Data sources
+## Description
 
-Data sources found...
+### Data sources
 
-... Source, description, download...
+Data sources for developing content for training are sought out.  The address of these data sources, its description, and the address to download the actual data files are noted as part of this documentation.
 
-## Use cases
+### Use cases
 
-How each data source might be used in a business
+Use cases for each data source are created: scenarios for which the data might be used or would be useful.  The byproducts of the execution of these use cases; such as scripts, graphics, models, and other formats of analysis, serve as content for the different training courses.
+
+For which courses each use case would contribute are identified.  Details on how each use case can be used in each traning course are found in [Trello](http://trello.com).
 
 ## Files
 Each data source housed contains the following files:
