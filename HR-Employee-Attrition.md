@@ -10,8 +10,8 @@
 |:---------|:---:|:-----------:|:----:|:-:|:---------------:|:--------------------:|
 | EDA |  |  | x | x |  |  |
 | Employee satisfaction survey and performance rating report |  |  |  | x | x |  |
-| Employee retention prediction |  |  |  |  |  | x |
 | Salary benchmarking |  |  |  |  |  | x |
+| Employee retention prediction |  |  |  |  |  | x |
 
 ***
 
