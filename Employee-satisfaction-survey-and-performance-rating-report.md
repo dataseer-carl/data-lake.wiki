@@ -2,6 +2,8 @@
 
 ## Employee satisfaction survey and performance rating report
 
+[**Trello**](https://trello.com/b/KeOa7RxO/hr-employee-attrition)
+
 ### R
 
 Raw data can be divided into three to four datasets:
@@ -22,5 +24,12 @@ Exercise would be a great last day workshop for **R** since drafting the report 
 
 ### Unsupervised ML
 
-Having data on
+Employee satisfaction could be made more actionable by identifying segments of employees according to their levels of satisfaction.  The different work aspects whose satisfaction levels define the different segments for discovery are:
 
+* **Environment Satisfaction**
+* **Job Involvement**
+* **Job Satisfaction**
+* **Relationship Satisfaction**
+* **Work Life Balance**
+
+The exercise is to not just discover employee segments but also identify action plans by comparing with other information such as age, department-education field pairs, distance from home, and performance rating; or just simply understanding the profile of each segment.
