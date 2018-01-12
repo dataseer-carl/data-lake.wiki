@@ -15,13 +15,17 @@
 
 ***
 
-## Files
+## [Files](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_HR%20Employee%20Attrition/Raw)
+
+Click section header above to view data files.
 
 | Filename | Columns | Rows | Size |
 |:---------|--------:|-----:|-----:|
 | WA_Fn-UseC_-HR-Employee-Attrition.csv | 35 columns | 1,470 rows | 227,977 bytes |
 
-### [WA_Fn-UseC_-HR-Employee-Attrition.csv](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_HR%20Employee%20Attrition/Raw)
+### [WA_Fn-UseC_-HR-Employee-Attrition.csv](https://github.com/dataseer-carl/data-lake/blob/master/IBM%20Watson_HR%20Employee%20Attrition/Raw/WA_Fn-UseC_-HR-Employee-Attrition.csv)
+
+Click section header above to view file.
 
 #### Schema
 
