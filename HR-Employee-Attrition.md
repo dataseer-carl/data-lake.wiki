@@ -6,8 +6,6 @@
 
 ## Use Cases
 
-[**Trello**](https://trello.com/b/KeOa7RxO/hr-employee-attrition)
-
 | Use case | Storyetelling | Excel Ninja | AVDD | R | Unsupervised ML | Predictive Analytics |
 |:---------|:---:|:-----------:|:----:|:-:|:---------------:|:--------------------:|
 | Employee satisfaction survey and performance rating report |  |  |  | x | x |  |
