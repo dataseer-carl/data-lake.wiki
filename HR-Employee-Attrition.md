@@ -8,7 +8,10 @@
 
 | Use case | Storyetelling | Excel Ninja | AVDD | R | Unsupervised ML | Predictive Analytics |
 |:---------|:---:|:-----------:|:----:|:-:|:---------------:|:--------------------:|
+| EDA |  |  | x | x |  |  |
 | Employee satisfaction survey and performance rating report |  |  |  | x | x |  |
+| Employee retention prediction |  |  |  |  |  | x |
+| Salary benchmarking |  |  |  |  |  | x |
 
 ***
 
