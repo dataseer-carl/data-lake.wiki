@@ -8,9 +8,9 @@ Single period transactions data.
 
 | Use case | DS1 | Excel Ninja | AVDD | R | Unsupervised ML | Predictive Analytics |
 |:---------|:---:|:-----------:|:----:|:-:|:---------------:|:--------------------:|
-| EAD |  |  | x | x |  |  |
-| Performance report |  | x | x | x |  |  |
-| Customer WL/ employee BL |  | x | x | x |  |  |
+| EDA |  |  | x | x |  |  |
+| End of period report |  |  | x | x |  |  |
+| Customer WL/ employee BL |  |  | x | x |  |  |
 
 ## Files
 
