@@ -4,3 +4,4 @@
    - [Employee satisfaction survey and performance rating report](https://github.com/dataseer-carl/data-lake/wiki/Employee-satisfaction-survey-and-performance-rating-report)
    - [Salary benchmarking](https://github.com/dataseer-carl/data-lake/wiki/Salary-benchmarking)
    - [Employee retention prediction](https://github.com/dataseer-carl/data-lake/wiki/Employee-retention-prediction)
+* [IT Help Desk](https://github.com/dataseer-carl/data-lake/wiki/IT-Help-Desk)
