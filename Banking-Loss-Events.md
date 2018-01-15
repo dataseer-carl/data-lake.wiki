@@ -1,6 +1,6 @@
 # IBM Watson Banking Loss Events
 
-[**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_Banking%20Loss%20Events)
+[**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_Banking%20Loss%20Events) | [**Trello board**](https://trello.com/b/6TKF0kkW/banking-loss-events)
 
 Good depiction of a typical operational loss events database of a bank.  Data file being an xlsx-file is nice touch since operational risk database typically manually collated from decentralised sources.
 
