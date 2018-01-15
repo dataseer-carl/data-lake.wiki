@@ -53,6 +53,8 @@ Note that some feature engineering might be required, such as:
 
 #### Use cases
 
+It is not practical to split the data for this use case into train and test sets.  Therefore, these use cases is great as a workshop task for Day 1 of Predictive Analytics and AI for Business.
+
 ##### Salary benchmarking
 
 A predictive model that can say what the expected salary level is given a particular set of qualifications and achievements of a candidate.
