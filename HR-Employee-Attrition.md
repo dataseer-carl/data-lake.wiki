@@ -2,7 +2,7 @@
 
 [**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_HR%20Employee%20Attrition) | [**Trello board**](https://trello.com/b/nqAlDw3O/hr-employee-attrition)
 
-Good for analysing a master dataset consolidated from three datasets: *employee satisfaction survey*, *performance ratings*, and *employee database*.
+Good for analysing a master dataset consolidated from snapshots of three datasets: *employee satisfaction survey*, *performance ratings*, and *employee database*.
 
 ## Use Cases
 
