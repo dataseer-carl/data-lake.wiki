@@ -2,15 +2,13 @@
 
 [**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_IT%20Help%20Desk) | [**Trello board**](https://trello.com/b/Y7kW4Q7O/it-help-desk)
 
-Help desk activity data for single period.
+Help desk activity data for single period.  Includes only closed tickets.
 
 ## Cases
 
 | Use case | DS1 | Excel Ninja | AVDD | R | Unsupervised ML | Predictive Analytics |
 |:---------|:---:|:-----------:|:----:|:-:|:---------------:|:--------------------:|
-| EDA |  |  | x | x |  |  |
 | End of period report |  |  | x | x |  |  |
-| Customer WL/ employee BL |  |  | x | x |  |  |
 
 ## Files
 
