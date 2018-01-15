@@ -2,7 +2,7 @@
 
 [**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_IT%20Help%20Desk) | [**Trello board**](https://trello.com/b/Y7kW4Q7O/it-help-desk)
 
-Help desk activity data for single period.  Includes only closed tickets.  Great dataset to use for drilldowns from KPIs to individual performance using dashboards.
+Help desk activity data for single period generated from logs.  Includes only closed tickets.  Great dataset to use for drilldowns from KPIs to individual performance using dashboards.
 
 ## Cases
 
