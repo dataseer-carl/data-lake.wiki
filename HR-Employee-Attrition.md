@@ -2,7 +2,7 @@
 
 [**GitHub page**](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_HR%20Employee%20Attrition)
 
-> Find out the leading drivers of Employee Attrition. Track and analyze employee satisfaction and retain valuable employees.
+Good for analysing a master dataset consolidated from three datasets: *employee satisfaction survey*, *performance ratings*, and *employee database*.
 
 ## Use Cases
 
