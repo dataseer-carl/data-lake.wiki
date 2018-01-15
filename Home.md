@@ -18,12 +18,6 @@ Each data source housed contains the following files:
 
 ## Navigating this wiki
 
-You can use the custom sidebar to the right to navigate through this wiki.
+A page set-up for each data source.  Individual pages are created as sub-items of their data source.
 
-### Adding use cases
-
-Below are the steps undertaken to add use cases:
-
-1. Add row to use case-course matrix in the Data Source page;
-2. Add page to the wiki for the use case; and
-3. Add use case link to the table of contents in the sidebar.
+You can use the custom sidebar to the right to navigate through the different data sources and use cases thereof.
