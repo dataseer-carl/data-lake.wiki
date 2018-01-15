@@ -2,7 +2,7 @@
 
 ## Employee satisfaction survey and performance rating report
 
-[**Trello**](https://trello.com/b/KeOa7RxO/hr-employee-attrition)
+[**Trello card**](https://trello.com/c/aNGZd2yI/5-satisfaction-and-performance-report)
 
 ### R
 
