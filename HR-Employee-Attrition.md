@@ -1,5 +1,6 @@
 # IBM Watson HR Employee Attrition
 
+[**GitHub page**](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_HR%20Employee%20Attrition) | 
 [**Source**](https://www.ibm.com/communities/analytics/watson-analytics-blog/guide-to-sample-datasets/) | [**Description**](https://www.kaggle.com/pavansubhasht/ibm-hr-analytics-attrition-dataset) | [**Download**](https://community.watsonanalytics.com/wp-content/uploads/2015/03/WA_Fn-UseC_-HR-Employee-Attrition.csv)
 
 > Find out the leading drivers of Employee Attrition. Track and analyze employee satisfaction and retain valuable employees.
