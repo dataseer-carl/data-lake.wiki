@@ -2,7 +2,7 @@
 
 ## Salary benchmarking
 
-[**Trello**](https://trello.com/c/ZhfcHWb6/6-salary-benchmarking)
+[**Trello**](https://trello.com/c/ZhfcHWb6/6-salary-benchmarking) | GitHub repo
 
 ### Predictive Analytics
 
