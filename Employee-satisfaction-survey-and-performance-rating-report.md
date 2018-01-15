@@ -2,7 +2,7 @@
 
 ## Employee satisfaction survey and performance rating report
 
-[**Trello card**](https://trello.com/c/aNGZd2yI/5-satisfaction-and-performance-report)
+[**Trello card**](https://trello.com/c/aNGZd2yI/5-satisfaction-and-performance-report) | GitHub repo
 
 ### R
 
