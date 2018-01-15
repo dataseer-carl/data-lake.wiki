@@ -2,7 +2,7 @@
 
 ## End of period report
 
-Trello card | GitHub repo
+[**Trello card**](https://trello.com/c/xCUkV24T/4-template-use-case) | GitHub repo
 
 ### AVDD
 
