@@ -1,8 +1,8 @@
 # IBM Watson IT Help Desk
 
-[**GitHub page**](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_IT%20Help%20Desk)
+[**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_IT%20Help%20Desk)
 
-Single period transactions data.
+Single period help desk activity data.
 
 ## Cases
 
