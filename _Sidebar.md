@@ -6,5 +6,6 @@
 * [IT Help Desk](https://github.com/dataseer-carl/data-lake/wiki/IT-Help-Desk)
    - [End of period report](https://github.com/dataseer-carl/data-lake/wiki/End-of-period-report)
 * [Banking Loss Events](https://github.com/dataseer-carl/data-lake/wiki/Banking-Loss-Events)
+   - [Operational Loss report](https://github.com/dataseer-carl/data-lake/wiki/Operational-Loss-report)
 * [Sales Win Loss](https://github.com/dataseer-carl/data-lake/wiki/Sales-Win-Loss)
 * [The Complete Journey](https://github.com/dataseer-carl/data-lake/wiki/The-Complete-Journey)
