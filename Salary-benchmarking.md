@@ -2,7 +2,7 @@
 
 ## Salary benchmarking
 
-[**Trello**](https://trello.com/b/KeOa7RxO/hr-employee-attrition)
+[**Trello**](https://trello.com/c/ZhfcHWb6/6-salary-benchmarking)
 
 ### Predictive Analytics
 
