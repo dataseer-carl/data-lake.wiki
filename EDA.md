@@ -2,7 +2,7 @@
 
 ## Exploratory Data Analysis
 
-[**Trello**](https://trello.com/b/KeOa7RxO/hr-employee-attrition)
+[**Trello**](https://trello.com/c/SJdhlOYu/8-eda) | GitHub repo
 
 ### AVDD
 
