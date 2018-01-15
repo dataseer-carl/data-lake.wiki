@@ -4,6 +4,10 @@
 
 [**Trello card**](https://trello.com/c/LKLZGfcD/4-operational-loss-report) | GitHub repo
 
+### Data
+
+Must filter data per year; except for when producing historical trends: data must be historical until as-of-year.
+
 ### AVDD: Viz
 
 - [ ] **Bubble grid** of event frequency per *Business* vs. *Risk Category*<br/>
@@ -13,6 +17,9 @@ Indicator of UX (i.e. reputational risk) and breakdown of controls
 - [ ] **Heat map** of *recovery rate* per *region* vs. *business*
 - [ ] **Small multiples of scatter plots** of "Discovery lag" vs. *Losses* per *Region*<br/>
 Assess efficacy of operational risk controls
+- [ ] **Horizon plot** of annual losses per *Risk Category*<br/>
+Alternative to facetted line plot with too many panels
+- [ ] **Calendar heatmap** of losses of each event for the year
 
 ### R
 
