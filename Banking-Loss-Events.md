@@ -2,21 +2,17 @@
 
 [**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_Banking%20Loss%20Events)
 
-Good depiction of a typical operational loss events database of a bank.
-
-Data file being an xlsx-file is nice touch since operational risk database typically manually collated from decentralised sources.
+Good depiction of a typical operational loss events database of a bank.  Data file being an xlsx-file is nice touch since operational risk database typically manually collated from decentralised sources.
 
 ## Cases
 
 | Use case | DS1 | EAD | AVDD | R | Unsupervised ML | Predictive Analytics |
 |:---------|:---:|:-----------:|:----:|:-:|:---------------:|:--------------------:|
-| EDA |  |  | x |  |  |  |
-| Operational Loss report |  |  | x | x | x |  |
-| Operational Loss segmentation |  |  |  |  | x |  |
+| Operational Loss report |  |  | x | x |  |  |
 
 ***
 
-## Files
+## [Files](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_Banking%20Loss%20Events/Raw)
 
 | Filename | Columns | Rows | Size |
 |:---------|--------:|-----:|-----:|
