@@ -6,17 +6,20 @@
 
 ### AVDD
 
-- [ ] **Treemap** of *Department*, *Education Field*, *Gender*: talent background composition per department<br/>
-Illustrate the ff as well:
-   * comparison with donut charts
-   * versatility in showing different levels of hierarchy (*Department* and *Education Field* vs. *Department*, *Education Field*, and *Gender*)
-- [ ] **Mosaic plot** of *Department* vs. *Job Satisfaction*: visualise concern and relevance<br/>
-Preface with visualising survey results.
-   * Begin with stacked bar chart per *Job Satisfaction* response
-   * Show multiple stacked bar chart of *Job Satisfaction* per *Department*
-   * Visualise concern and relevance using mosaic plot of *Department* vs. *Job Satisfaction*
-- [ ] **Mosaic plot** of *Job Involvement* vs. *Job Satisfaction*: for the purpose of projecting consistency of talent availability, are those who are involved also satisfied?
-   * Start with explanation of using scatter plot to visualise correlation
-   * Demonstrate shortcoming of scatter plot for comparing two categoricals
-   * Show mosaic plot of *Job Involvement* and *Job Satisfaction*
-   * Use two different hues for *Job Involvement* and *Job Satisfaction*
+EDA aims to demo how to extract insights using viz.  It can also demo some alternatives to bar charts:
+
+The ff are some questions that might be of interest in this dataset:
+
+- [ ] Talent background composition per department
+   * **Stacked bar chart** of *Education Field* mix per *Department*
+   * **Small multiples of donut chart** of *Education Field* per *Department*
+   * **Treemap** of *Department*, *Education Field*, *Gender*
+- [ ] Satisfaction levels
+  * **Stacked bar chart** of overall *Job Satisfaction*
+  * **100% stacked bar chart** of *Job Satisfaction* vs. *Department*
+  * **Mosaic plot** of *Job Satisfaction* vs. *Department*; visualise concern and relevance
+- [ ] Productivity and risk levels
+   * **Scatter plot** of *Job Involvement* vs. *Job Satisfaction* w/o jitter: inadequacy of scatter plot for categoricals<br/>
+   Would be good to just after explanation of a proper scatter plot
+   * **Scatter plot** of *Job Involvement* vs. *Job Satisfaction* w/ jitter
+   * **Mosaic plot** of *Job Involvement* vs. *Job Satisfaction*
