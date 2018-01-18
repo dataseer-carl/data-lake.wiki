@@ -26,3 +26,9 @@ Alternative to facetted line plot with too many panels
 The R scripts used to produce ggplot2 plots for **AVDD: Viz** will also be used in instructor-led demos during viz day in R.
 
 Apart from, creation of reporting tables to show breakdown of operational losses across years can be used in data wrangling lectures.
+
+Basically, two versions of the report can be created: one traditional (tables) and a viz-laden version.  The report should be able to convey at least the ff:
+
+* Breakdown of total losses, recovery amounts, and total net losses per year ala-FS
+* Frequency per risk category for each business line
+* Regional comparisons
