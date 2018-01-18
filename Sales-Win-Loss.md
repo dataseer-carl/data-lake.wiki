@@ -2,19 +2,19 @@
 
 [**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_Sales%20Win%20Loss)
 
-Good for analysing a master dataset consolidated from three datasets: *employee satisfaction survey*, *performance ratings*, and *employee database*.
+Depicts log of all sales opportunities in a given single period.
 
 ## Cases
 
-| Use case | DS1 | Excel Ninja | AVDD | R | Unsupervised ML | Predictive Analytics |
+| Use case | Storytelling | EAD | AVDD | R | Unsupervised | Predictive |
 |:---------|:---:|:-----------:|:----:|:-:|:---------------:|:--------------------:|
-| [ ] Sales performance report |  | x | x | x |  |  |
-| [ ] Identify sales process thresholds | x | x |  | x |  | x |
-| [ ] Predict outcome of "open" opportunities |  |  |  |  |  | x |
+| Sales process benchmarking |  |  |  |  |  |  |
+| Sales performance report |  |  |  |  |  |  |
+| Sales prospects |  |  |  | x |  | x |
 
 ***
 
-## Files
+## [Files](https://github.com/dataseer-carl/data-lake/tree/master/IBM%20Watson_Sales%20Win%20Loss/Raw)
 
 | Filename | Columns | Rows | Size |
 |:---------|--------:|-----:|-----:|
@@ -122,4 +122,4 @@ Good for analysing a master dataset consolidated from three datasets: *employee 
 
 Sales process followed by data apparently as follows:
 
-> Identified/Validating &rarr; Validated/Qualifying &rarr; Qualified/Gaining Agreement &rarr; Closing
+> Identified/Validating &rarr; Validated/Qualifying &rarr; Qualified/Gaining Agreement &rarr; Gained Agreement/Closing
