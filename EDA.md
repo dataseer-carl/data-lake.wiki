@@ -4,11 +4,9 @@
 
 [**Trello**](https://trello.com/c/SJdhlOYu/8-eda) | GitHub repo
 
-### AVDD
+### AVDD (Adv Viz) and R
 
-#### Adv Viz
-
-EDA aims to demo how to extract insights using viz.  It can also demo some alternatives to bar charts:
+EDA aims to demo how to extract insights using viz.  It can also demo some alternatives to bar charts.
 
 The ff are some questions that might be of interest in this dataset:
 
