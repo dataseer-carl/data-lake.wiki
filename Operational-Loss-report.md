@@ -24,3 +24,5 @@ Alternative to facetted line plot with too many panels
 ### R
 
 The R scripts used to produce ggplot2 plots for **AVDD: Viz** will also be used in instructor-led demos during viz day in R.
+
+Apart from, creation of reporting tables to show breakdown of operational losses across years can be used in data wrangling lectures.
