@@ -50,7 +50,7 @@ Whether or not the following columns can be used as features remain to be seen:
 Note that some feature engineering might be required, such as:
 * Disparity between **Job Role** and **Education Field**
 * Difference between **Education** and **Job Level**
-* Average Tenure per Companu
+* Average Tenure per Company
 
 #### Use cases
 
