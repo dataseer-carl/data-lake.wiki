@@ -8,8 +8,8 @@ Depicts log of all sales opportunities in a given single period.
 
 | Use case | Storytelling | EAD | AVDD | R | Unsupervised | Predictive |
 |:---------|:---:|:-----------:|:----:|:-:|:---------------:|:--------------------:|
-| Sales process benchmarking |  |  |  |  |  |  |
-| Sales performance report |  |  |  |  |  |  |
+| Sales process benchmarking |  |  |  |  |  | x |
+| Sales performance report |  |  |  | x |  |  |
 | Sales prospects |  |  |  | x |  | x |
 
 ***
