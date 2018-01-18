@@ -8,27 +8,47 @@
 
 Must filter data per year; except for when producing historical trends: data must be historical until as-of-year.
 
-### AVDD: Viz
+### Report contents
 
-- [ ] **Bubble grid** of event frequency per *Business* vs. *Risk Category*<br/>
-Indicator of UX (i.e. reputational risk) and breakdown of controls
-- [ ] **Treemap** of breakdown of total net losses per *Region*, *Business*, *Risk Category*, and *Risk Sub-Category*
-- [ ] **Small multiples of line charts** of annual total losses per *Region*
-- [ ] **Heat map** of *recovery rate* per *region* vs. *business*
-- [ ] **Small multiples of scatter plots** of "Discovery lag" vs. *Losses* per *Region*<br/>
-Assess efficacy of operational risk controls
-- [ ] **Horizon plot** of annual losses per *Risk Category*<br/>
-Alternative to facetted line plot with too many panels
-- [ ] **Calendar heatmap** of losses of each event for the year
+Since data should be divided into years, a report that contains the following can be produced for each year:
 
-### R
+- [ ] Loss breakdown: where did losses come from?
+   * Reporting table on overall summary
+   * Reporting table on regional summaries
+   * Reporting table on summaries per risk category
+   * Reporting table on summary per region per risk category
+- [ ] Monitoring for breakdown of controls: small but frequent events
+   * **Small multiples of line chart** of annual loss event frequency per *Business* vs. *Risk Category* <br/>
+   Comparison with historical baseline
+   * **Bubble grid** of loss event frequency per *Business* vs. *Risk Category* for each *Region* <br/>
+   If there is a deviation from baseline, what happened? Which *Region*s and *Business*es were affected?
+- [ ] Monitoring for breakdown of controls: rare but large events
+   * Comparison with historical baseline
+      + **Small multiples of bar chart** of annual losses per *Business* vs. *Risk Category*
+      + **Horizon plot** of monthly losses per *Business* vs. *Risk Category*
+   * If there is a deviation from baseline, what happened? Which *Region*s and *Business*es were affected?<br/>
+   **Treemap** of loss event frequency per *Business* vs. *Risk Category* for each *Region*
+- [ ] Monitoring for breakdown of controls: recovery rates
+   * **Heat map** of *Recovery Rate* per *Risk Category* vs. *Business* for each *Region*
+- [ ] Monitoring for breakdown of controls: timeliness in discovering loss events
+   * **Scatter plot** of "discovery lag" vs. magnitude of loss
+- [ ] History of loss events for the year: to provide context regarding losses
+   * **Calendar heat map** of losses
+   * **Calendar heat map** of loss event frequency
 
-The R scripts used to produce ggplot2 plots for **AVDD: Viz** will also be used in instructor-led demos during viz day in R.
+#### AVDD
 
-Apart from, creation of reporting tables to show breakdown of operational losses across years can be used in data wrangling lectures.
+##### Adv Viz
 
-Basically, two versions of the report can be created: one traditional (tables) and a viz-laden version.  The report should be able to convey at least the ff:
+Demonstration of custom plots
 
-* Breakdown of total losses, recovery amounts, and total net losses per year ala-FS
-* Frequency per risk category for each business line
-* Regional comparisons
+##### Dashboard Design
+
+Demonstration of drilldowns and details on-demand
+
+#### R
+
+Can be used as:
+
+* recreation of graphics and tables using previous year's data as workshop; and
+* demonstration of what kind of data wrangling is needed to visualise reporting tables
