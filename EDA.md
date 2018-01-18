@@ -19,7 +19,6 @@ The ff are some questions that might be of interest in this dataset:
   * **100% stacked bar chart** of *Job Satisfaction* vs. *Department*
   * **Mosaic plot** of *Job Satisfaction* vs. *Department*; visualise concern and relevance
 - [ ] Productivity and risk levels
-   * **Scatter plot** of *Job Involvement* vs. *Job Satisfaction* w/o jitter: inadequacy of scatter plot for categoricals<br/>
-   Would be good to just after explanation of a proper scatter plot
+   * **Scatter plot** of *Job Involvement* vs. *Job Satisfaction* w/o jitter: inadequacy of scatter plot for categoricals; would be good to just after explanation of a proper scatter plot
    * **Scatter plot** of *Job Involvement* vs. *Job Satisfaction* w/ jitter
    * **Mosaic plot** of *Job Involvement* vs. *Job Satisfaction*
