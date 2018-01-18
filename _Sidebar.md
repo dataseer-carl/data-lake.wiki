@@ -10,3 +10,14 @@
    - [Operational risk primer](https://github.com/dataseer-carl/data-lake/wiki/Operational-risk-primer)
 * [Sales Win Loss](https://github.com/dataseer-carl/data-lake/wiki/Sales-Win-Loss)
 * [The Complete Journey](https://github.com/dataseer-carl/data-lake/wiki/The-Complete-Journey)
+* Let's Get Sort of Real
+* Historical Fitch Ratings
+* OEC
+* Customer Profitability
+* Human Resources
+* IT Spend Analysis
+* Opportunity Analysis
+* Procurement Analysis
+* Retail Analysis
+* Sales and Marketing
+* Supplier Quality Analysis
