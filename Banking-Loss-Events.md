@@ -8,7 +8,8 @@ Good depiction of a typical operational loss events database of a bank.  Data fi
 
 | Use case | DS1 | EAD | AVDD | R | Unsupervised ML | Predictive Analytics |
 |:---------|:---:|:-----------:|:----:|:-:|:---------------:|:--------------------:|
-| Operational Loss report |  |  | x | x | x |  |
+| Operational Loss report |  |  | x | x |  |  |
+| Operational risk primer |  |  |  |  | x |  |
 
 ***
 
