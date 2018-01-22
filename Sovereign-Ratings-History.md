@@ -2,7 +2,7 @@
 
 DataLake repo | [**Trello board**](https://trello.com/b/Z8LmSSzV/sovereign-ratings-history)
 
-Good example of a ratings migration dataset.
+Good example of a category migration or category tracking dataset.
 
 ## Cases
 
