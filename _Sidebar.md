@@ -4,6 +4,7 @@
    - [Operational Loss report](https://github.com/dataseer-carl/data-lake/wiki/Operational-Loss-report)
    - [Operational risk primer](https://github.com/dataseer-carl/data-lake/wiki/Operational-risk-primer)
 * [Sovereign Ratings History](https://github.com/dataseer-carl/data-lake/wiki/Sovereign-Ratings-History)
+   - [Ratings migration](https://github.com/dataseer-carl/data-lake/wiki/Ratings-migration)
 # Economics
 * OEC
 # HR
