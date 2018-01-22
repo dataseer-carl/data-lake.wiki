@@ -1,4 +1,4 @@
-# Sovereign Ratings History
+# Fitch Sovereign Ratings History
 
 DataLake repo | [**Trello board**](https://trello.com/b/Z8LmSSzV/sovereign-ratings-history)
 
