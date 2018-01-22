@@ -3,7 +3,7 @@
 * [Banking Loss Events](https://github.com/dataseer-carl/data-lake/wiki/Banking-Loss-Events)
    - [Operational Loss report](https://github.com/dataseer-carl/data-lake/wiki/Operational-Loss-report)
    - [Operational risk primer](https://github.com/dataseer-carl/data-lake/wiki/Operational-risk-primer)
-* Historical Fitch Ratings
+* [Sovereign Ratings History](https://github.com/dataseer-carl/data-lake/wiki/Sovereign-Ratings-History)
 # Economics
 * OEC
 # HR
