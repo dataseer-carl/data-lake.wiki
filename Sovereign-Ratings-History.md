@@ -8,7 +8,7 @@ Good example of a category migration or category tracking dataset.
 
 | Use case | DS1 | EAD | AVDD | R | Unsupervised ML | Predictive Analytics |
 |:---------|:---:|:-----------:|:----:|:-:|:---------------:|:--------------------:|
-| EDA |  |  | x | x | x |  |
+| Ratings migration |  |  | x | x | x |  |
 
 ***
 
