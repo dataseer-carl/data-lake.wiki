@@ -16,8 +16,6 @@
 # IT
 * [IT Help Desk](https://github.com/dataseer-carl/data-lake/wiki/IT-Help-Desk)
    - [End of period report](https://github.com/dataseer-carl/data-lake/wiki/End-of-period-report)
-# Manufacturing
-* Supplier Quality Analysis
 # Retail
 * [The Complete Journey](https://github.com/dataseer-carl/data-lake/wiki/The-Complete-Journey)
 * Let's Get Sort of Real
@@ -29,3 +27,6 @@
 * IT Spend Analysis
 * Procurement Analysis
 * Sales and Marketing
+
+# Supply Chain
+* Supplier Quality Analysis
