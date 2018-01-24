@@ -5,27 +5,32 @@
    - [Operational risk primer](https://github.com/dataseer-carl/data-lake/wiki/Operational-risk-primer)
 * [Sovereign Ratings History](https://github.com/dataseer-carl/data-lake/wiki/Sovereign-Ratings-History)
    - [Ratings migration](https://github.com/dataseer-carl/data-lake/wiki/Ratings-migration)
+
 # Economics
 * OEC
+
 # HR
 * [HR Employee Attrition](https://github.com/dataseer-carl/data-lake/wiki/HR-Employee-Attrition)
    - [EDA](https://github.com/dataseer-carl/data-lake/wiki/EDA)
    - [Employee satisfaction survey and performance rating report](https://github.com/dataseer-carl/data-lake/wiki/Employee-satisfaction-survey-and-performance-rating-report)
    - [Salary benchmarking](https://github.com/dataseer-carl/data-lake/wiki/Salary-benchmarking)
 * Human Resources
+
 # IT
 * [IT Help Desk](https://github.com/dataseer-carl/data-lake/wiki/IT-Help-Desk)
    - [End of period report](https://github.com/dataseer-carl/data-lake/wiki/End-of-period-report)
+
 # Retail
 * [The Complete Journey](https://github.com/dataseer-carl/data-lake/wiki/The-Complete-Journey)
 * Let's Get Sort of Real
-* Retail Analysis
+
 # Sales and Finance
 * [Sales Win Loss](https://github.com/dataseer-carl/data-lake/wiki/Sales-Win-Loss)
 * Customer Profitability
 * Opportunity Analysis
 * IT Spend Analysis
 * Procurement Analysis
+* Retail Analysis
 * Sales and Marketing
 
 # Supply Chain
