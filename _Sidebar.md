@@ -27,7 +27,7 @@
 # Sales and Finance
 * [Sales Win Loss](https://github.com/dataseer-carl/data-lake/wiki/Sales-Win-Loss)
 * Customer Profitability
-* Opportunity Analysis
+* [Opportunity Analysis](https://github.com/dataseer-carl/data-lake/wiki/Opportunity-Analysis)
 * IT Spend Analysis
 * Procurement Analysis
 * [Retail Analysis](https://github.com/dataseer-carl/data-lake/wiki/Retail-Analysis)
