@@ -1,6 +1,6 @@
 # Fitch Sovereign Ratings History
 
-DataLake repo | [**Trello board**](https://trello.com/b/Z8LmSSzV/sovereign-ratings-history)
+[**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/Fitch_Sovereign%20Ratings%20History) | [**Trello board**](https://trello.com/b/Z8LmSSzV/sovereign-ratings-history)
 
 Good example of a category migration or category tracking dataset.
 
