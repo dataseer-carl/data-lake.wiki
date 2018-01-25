@@ -1,14 +1,14 @@
-# IBM Watson Banking Loss Events
+# Power BI Opportunity Analysis
 
 [**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/Power%20BI_Opportunity%20Analysis) | [**Trello board**](https://trello.com/b/2tjz8aRn/opportunity-analysis)
 
-Good depiction of a typical operational loss events database of a bank.  Data file being an xlsx-file is nice touch since operational risk database typically manually collated from decentralised sources.
+Deals tracking data.
 
 ## Cases
 
 | Use case | DS1 | EAD | AVDD | R | Unsupervised ML | Predictive Analytics |
 |:---------|:---:|:---:|:----:|:-:|:---------------:|:--------------------:|
-| Operational Loss report |  |  | x | x |  |  |
+| Lead status report |  |  | x | x |  |  |
 
 ***
 
