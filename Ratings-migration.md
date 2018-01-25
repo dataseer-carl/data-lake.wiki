@@ -2,7 +2,7 @@
 
 ## Ratings migration
 
-[**Trello card**](https://trello.com/c/VgnMGhJv/5-ratings-migration) | GitHub repo
+[**Trello card**](https://trello.com/c/VgnMGhJv/5-ratings-migration) | [**GitHub repo**](https://github.com/dataseer-carl/data-lake/tree/first-usecase/Fitch_Sovereign%20Ratings%20History/UseCases/Ratings%20Migration)
 
 How do the ratings change?
 
