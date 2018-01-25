@@ -1,6 +1,6 @@
 #  Power BI Supplier Quality Analysis
 
-[**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/Power%20BI_Supplier%20Quality%20Analysis) | Trello board
+[**DataLake repo**](https://github.com/dataseer-carl/data-lake/tree/master/Power%20BI_Supplier%20Quality%20Analysis) | [**Trello board**](https://trello.com/b/AZnsgQmF/supplier-quality-analysis)
 
 Only includes defects that have happened already.  Hence, cannot compute for metrics such as failure rate.  Only good for exercise in routine defect monitoring reporting.
 
