@@ -24,7 +24,7 @@
 * [The Complete Journey](https://github.com/dataseer-carl/data-lake/wiki/The-Complete-Journey)
 * Let's Get Sort of Real
 
-# Sales and Finance
+# Sales
 * [Sales Win Loss](https://github.com/dataseer-carl/data-lake/wiki/Sales-Win-Loss)
 * [Opportunity Analysis](https://github.com/dataseer-carl/data-lake/wiki/Opportunity-Analysis)
 * [Retail Analysis](https://github.com/dataseer-carl/data-lake/wiki/Retail-Analysis)
