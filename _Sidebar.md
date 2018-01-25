@@ -14,7 +14,7 @@
    - [EDA](https://github.com/dataseer-carl/data-lake/wiki/EDA)
    - [Employee satisfaction survey and performance rating report](https://github.com/dataseer-carl/data-lake/wiki/Employee-satisfaction-survey-and-performance-rating-report)
    - [Salary benchmarking](https://github.com/dataseer-carl/data-lake/wiki/Salary-benchmarking)
-* Human Resources
+* [Human Resources](https://github.com/dataseer-carl/data-lake/wiki/Human-Resources)
 
 # IT
 * [IT Help Desk](https://github.com/dataseer-carl/data-lake/wiki/IT-Help-Desk)
