@@ -34,4 +34,4 @@
 * Sales and Marketing
 
 # Supply Chain
-* Supplier Quality Analysis
+* [Supplier Quality Analysis](https://github.com/dataseer-carl/data-lake/wiki/Supplier-Quality-Analysis)
