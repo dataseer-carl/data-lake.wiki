@@ -30,7 +30,7 @@
 * Opportunity Analysis
 * IT Spend Analysis
 * Procurement Analysis
-* Retail Analysis
+* [Retail Analysis](https://github.com/dataseer-carl/data-lake/wiki/Retail-Analysis)
 * Sales and Marketing
 
 # Supply Chain
