@@ -7,7 +7,7 @@
    - [Ratings migration](https://github.com/dataseer-carl/data-lake/wiki/Ratings-migration)
 
 # Economics
-* OEC
+* [International Trade](https://github.com/dataseer-carl/data-lake/wiki/International-Trade)
 
 # HR
 * [HR Employee Attrition](https://github.com/dataseer-carl/data-lake/wiki/HR-Employee-Attrition)
